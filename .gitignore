@@ -1,0 +1,36 @@
+############################
+# OS
+############################
+
+.DS_Store
+Thumbs.db
+
+############################
+# Node
+############################
+
+node_modules
+npm-debug.log*
+yarn-error.log
+
+############################
+# Strapi
+############################
+
+.env
+.tmp
+.cache
+.strapi
+.strapi-updater.json
+types/generated
+build
+dist
+exports
+*.cache
+
+############################
+# Logs
+############################
+
+logs
+*.log

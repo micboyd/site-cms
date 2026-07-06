@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "skills",
+  "info": {
+    "singularName": "skill",
+    "pluralName": "skills",
+    "displayName": "Skill",
+    "description": "Skills and proficiencies"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "frontend",
+        "backend",
+        "database",
+        "devops",
+        "design",
+        "tools",
+        "soft_skills",
+        "other"
+      ],
+      "default": "other"
+    },
+    "proficiency": {
+      "type": "integer",
+      "min": 1,
+      "max": 100
+    },
+    "yearsOfExperience": {
+      "type": "decimal"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

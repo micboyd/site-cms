@@ -1,0 +1,36 @@
+{
+  "name": "site-cms",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal site CMS built with Strapi",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.50.0",
+    "@strapi/plugin-users-permissions": "5.50.0",
+    "@strapi/strapi": "5.50.0",
+    "better-sqlite3": "12.8.0",
+    "pg": "^8.22.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "4759c60c-6054-445f-b720-d7c3e993fe02",
+    "installId": "4453e4fee5eeee9d7044f822abaafddc555eed9eb7b0ff0f0fdae9da97d80484"
+  }
+}
