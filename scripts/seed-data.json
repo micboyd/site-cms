@@ -1,0 +1,142 @@
+{
+  "profiles": [
+    {
+      "fullName": "Michael Boyd",
+      "headline": "Full-Stack Software Engineer",
+      "bio": "Full-stack Software Engineer based in Edinburgh with 8+ years of experience building and scaling production web applications.",
+      "email": "michael_boyd@live.co.uk",
+      "location": "Edinburgh",
+      "website": "https://mb-personal-site.netlify.app",
+      "socialLinks": {
+        "github": "https://github.com/micboyd"
+      }
+    }
+  ],
+  "experiences": [
+    {
+      "company": "Forrit",
+      "position": "Software Engineer",
+      "location": "Edinburgh",
+      "startDate": "2021-10-01",
+      "current": true,
+      "description": "- Rebuilt CMS platform across multiple versions\n- Designed page management engine for large datasets\n- Implemented multi-locale content authoring\n- Improved team workflows and mentored junior developers\n\n**Tech:** TypeScript, Angular, Figma, Docker, SQL, Azure, Unit Testing",
+      "sortOrder": 1
+    },
+    {
+      "company": "Pass The Keys",
+      "position": "Software Engineer",
+      "location": "Remote",
+      "startDate": "2020-11-01",
+      "endDate": "2021-10-01",
+      "current": false,
+      "description": "- Built rate card feature for pricing management\n- Delivered React portal features\n- Migrated Django templates to Angular\n- Rebuilt marketing website and customer onboarding\n\n**Tech:** TypeScript, React, Angular, SCSS, AWS, Figma, Python, PostgreSQL",
+      "sortOrder": 2
+    },
+    {
+      "company": "Forrit",
+      "position": "Web Developer",
+      "location": "Edinburgh",
+      "startDate": "2018-10-01",
+      "endDate": "2020-11-01",
+      "current": false,
+      "description": "- Delivered NHS clinical tracking platform in .NET MVC\n- Led Tesco Bank website rebuild\n- Delivered Angular projects\n\n**Tech:** TypeScript, Angular, SCSS, .NET MVC, C#",
+      "sortOrder": 3
+    },
+    {
+      "company": "Kin & Karta",
+      "position": "Web Developer",
+      "location": "Edinburgh",
+      "startDate": "2016-06-01",
+      "endDate": "2018-10-01",
+      "current": false,
+      "description": "- Delivered sites for major clients including Expedia, Lloyds Bank and Bank of Scotland\n- Worked across React, Angular, Vue.js and jQuery stacks\n\n**Tech:** JavaScript, jQuery, SCSS, HTML, .NET MVC, C#",
+      "sortOrder": 4
+    }
+  ],
+  "skills": [
+    { "name": "React", "category": "frontend", "sortOrder": 1 },
+    { "name": "TypeScript", "category": "frontend", "sortOrder": 2 },
+    { "name": "JavaScript (ES6+)", "category": "frontend", "sortOrder": 3 },
+    { "name": "Node.js", "category": "backend", "sortOrder": 4 },
+    { "name": "Next.js", "category": "frontend", "sortOrder": 5 },
+    { "name": "Angular", "category": "frontend", "sortOrder": 6 },
+    { "name": "CSS/SCSS/Tailwind", "category": "frontend", "sortOrder": 7 },
+    { "name": "MongoDB", "category": "database", "sortOrder": 8 },
+    { "name": "PostgreSQL", "category": "database", "sortOrder": 9 },
+    { "name": "REST APIs", "category": "backend", "sortOrder": 10 },
+    { "name": "GraphQL", "category": "backend", "sortOrder": 11 },
+    { "name": "Cypress", "category": "tools", "sortOrder": 12 },
+    { "name": "Unit Testing", "category": "tools", "sortOrder": 13 },
+    { "name": "Mentoring & Coaching", "category": "soft_skills", "sortOrder": 14 },
+    { "name": "Collaboration", "category": "soft_skills", "sortOrder": 15 },
+    { "name": "Stakeholder Management", "category": "soft_skills", "sortOrder": 16 },
+    { "name": "Communication", "category": "soft_skills", "sortOrder": 17 },
+    { "name": "Project Planning & Estimation", "category": "soft_skills", "sortOrder": 18 },
+    { "name": "Product Thinking", "category": "soft_skills", "sortOrder": 19 },
+    { "name": "Empathy", "category": "soft_skills", "sortOrder": 20 }
+  ],
+  "educations": [
+    {
+      "institution": "Edinburgh College",
+      "degree": "Higher National Diploma",
+      "fieldOfStudy": "Computing",
+      "endDate": "2013-06-01",
+      "sortOrder": 1
+    }
+  ],
+  "projects": [
+    {
+      "name": "Condition Tracker",
+      "description": "A platform for tracking an athlete's strength, conditioning & nutrition.",
+      "status": "live",
+      "url": "https://www.conditiontrack.com",
+      "technologies": ["Angular", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MongoDB", "JWT", "Heroku", "Netlify"],
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "name": "Munro Locator",
+      "description": "Mountain tracking and trip planning app supporting multiple mountain classifications worldwide, with features for browsing, planning hikes, logging summits, and route calculation tools.",
+      "status": "live",
+      "url": "https://www.munrolocator.com",
+      "technologies": ["Angular", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Leaflet", "Mapbox", "Open-Meteo", "JWT", "Heroku", "Netlify"],
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "name": "Personal Site",
+      "description": "A clean portfolio and profile built with Next.js, Tailwind CSS, and TypeScript.",
+      "status": "live",
+      "url": "https://mb-personal-site.netlify.app",
+      "technologies": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "featured": false,
+      "sortOrder": 3
+    },
+    {
+      "name": "CMS Platform (Forrit)",
+      "description": "Content management system featuring page management and multi-locale content authoring.",
+      "status": "live",
+      "url": "https://www.forrit.com",
+      "technologies": ["Angular", "TypeScript", "Azure", "SQL", "Docker"],
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "name": "Tesco Bank Website",
+      "description": "Full website rebuild spanning front end, back end, and CMS integration with performance improvements.",
+      "status": "live",
+      "url": "https://www.tescobank.com",
+      "technologies": ["TypeScript", "SCSS", ".NET MVC", "jQuery", "C#", "Azure", "SQL"],
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "name": "NHS ECT Tracking Platform",
+      "description": "Internal platform for tracking ECT patients across NHS Scotland clinics.",
+      "status": "archived",
+      "technologies": [".NET MVC", "C#", "SQL"],
+      "featured": false,
+      "sortOrder": 6
+    }
+  ]
+}
